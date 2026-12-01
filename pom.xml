@@ -16,6 +16,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <jetty.version>11.0.26</jetty.version>
         <lombok.version>1.18.46</lombok.version>
+        <flowingcode.commons.demo.version>5.5.0</flowingcode.commons.demo.version>
     </properties>
     <organization>
 	   <name>Flowing Code</name>
@@ -143,7 +144,7 @@
 		<dependency>
 			<groupId>com.flowingcode.vaadin.addons.demo</groupId>
 			<artifactId>commons-demo</artifactId>
-			<version>5.0.0</version>
+			<version>${flowingcode.commons.demo.version}</version>
 			<scope>test</scope>
 		</dependency>
     </dependencies>
